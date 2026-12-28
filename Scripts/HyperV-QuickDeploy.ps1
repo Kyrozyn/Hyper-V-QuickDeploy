@@ -415,6 +415,12 @@ function Set-OsDefaults([string]$imageKey) {
         $txtCpu.Text  = "4"
         $txtRam.Text  = "4"
         $txtDisk.Text = if ($imageKey -like 'windows-11*') { "60" } else { "40" }
+    } elseif ($imageKey -like 'ubuntu-*-desktop') {
+        $txtUser.Text = "ubuntu"
+        $txtPass.Text = "ubuntu123"
+        $txtCpu.Text  = "4"
+        $txtRam.Text  = "4"
+        $txtDisk.Text = "30"
     } else {
         if (-not $distro) { $distro = "user" }
         $txtUser.Text = $distro
@@ -457,7 +463,7 @@ function Update-TemplateStatus {
             $panelWinGuide.Visibility = "Collapsed"
         }
     } elseif ($isWin) {
-        $txtTemplateStatus.Text = "No template yet — pick ISO"
+        $txtTemplateStatus.Text = "No template yet ï¿½ pick ISO"
         $btnDownloadImg.Content = "Build ISO..."
         $btnDownloadImg.IsEnabled = (-not $script:sync.Busy)
         $panelWinGuide.Visibility = "Visible"

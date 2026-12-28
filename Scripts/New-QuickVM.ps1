@@ -152,6 +152,7 @@ if ($targetBytes -gt $vhdInfo.Size) {
 
 $isFlatcar = ($ImageKey -like 'flatcar-*')
 $isWindows = ($ImageKey -like 'windows-*')
+$isUbuntuDesktop = ($ImageKey -like 'ubuntu-*-desktop')
 
 # 2. Buat file konfigurasi seed.iso (cloud-init / Flatcar config-2 / Windows unattend)
 Write-Host "[2/4] Membuat seed.iso ($(if ($isWindows) { 'Windows unattend' } elseif ($isFlatcar) { 'config-2 / Flatcar' } else { 'cloud-init' }))..." -ForegroundColor Yellow
@@ -363,6 +364,29 @@ local-hostname: $Name
 "@
     }
 
+    $desktopBlock = ""
+    if ($isUbuntuDesktop) {
+        $desktopBlock = @"
+package_update: true
+package_upgrade: false
+packages:
+  - ubuntu-desktop-minimal
+runcmd:
+  - [ sh, -c, "echo 'Provisioned by Hyper-V QuickDeploy (Ubuntu Desktop)' > /etc/motd" ]
+  - [ systemctl, set-default, graphical.target ]
+power_state:
+  mode: reboot
+  message: "Rebooting into Ubuntu Desktop..."
+  timeout: 30
+"@
+    } else {
+        $desktopBlock = @"
+package_update: false
+runcmd:
+  - [ sh, -c, "echo 'Provisioned by Hyper-V script' > /etc/motd" ]
+"@
+    }
+
     $userData = @"
 #cloud-config
 hostname: $Name
@@ -379,9 +403,7 @@ chpasswd:
   list: |
     ${Username}:${Password}
 ssh_pwauth: true
-package_update: false
-runcmd:
-  - [ sh, -c, "echo 'Provisioned by Hyper-V script' > /etc/motd" ]
+$desktopBlock
 "@
 
     [System.IO.File]::WriteAllText((Join-Path $seedDir "meta-data"), ($metaData -replace "`r`n", "`n"), $utf8NoBom)
