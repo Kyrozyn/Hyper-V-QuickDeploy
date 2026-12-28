@@ -1,0 +1,17 @@
+# Hyper-V disks & images
+*.vhdx
+*.vhd
+*.avhdx
+*.img
+*.qcow2
+*.iso
+*.zip
+
+# Logs & temp
+*.log
+*.tmp
+
+# Local runtime directories
+VMs/
+ISOs/
+Tools/
