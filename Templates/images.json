@@ -1,100 +1,94 @@
 [
-  {
-    "Key": "ubuntu-26.04-server",
-    "Name": "Ubuntu 26.04 LTS - Server (CLI)",
-    "File": "ubuntu-26.04-server.vhdx",
-    "Url": "https://cloud-images.ubuntu.com/releases/26.04/release/ubuntu-26.04-server-cloudimg-amd64.img"
-  },
-  {
-    "Key": "ubuntu-26.04-minimal",
-    "Name": "Ubuntu 26.04 LTS - Minimal (CLI)",
-    "File": "ubuntu-26.04-minimal.vhdx",
-    "Url": "https://cloud-images.ubuntu.com/minimal/releases/resolute/release/ubuntu-26.04-minimal-cloudimg-amd64.img"
-  },
-  {
-    "Key": "ubuntu-26.04-desktop",
-    "Name": "Ubuntu 26.04 LTS - Desktop (GUI)",
-    "File": "ubuntu-26.04-server.vhdx",
-    "Url": "https://cloud-images.ubuntu.com/releases/26.04/release/ubuntu-26.04-server-cloudimg-amd64.img"
-  },
-  {
-    "Key": "ubuntu-24.04-server",
-    "Name": "Ubuntu 24.04 LTS - Server (CLI)",
-    "File": "ubuntu-24.04-template.vhdx",
-    "Url": "https://cloud-images.ubuntu.com/noble/current/noble-server-cloudimg-amd64.img"
-  },
-  {
-    "Key": "ubuntu-24.04-minimal",
-    "Name": "Ubuntu 24.04 LTS - Minimal (CLI)",
-    "File": "ubuntu-24.04-minimal.vhdx",
-    "Url": "https://cloud-images.ubuntu.com/minimal/releases/noble/release/ubuntu-24.04-minimal-cloudimg-amd64.img"
-  },
-  {
-    "Key": "ubuntu-24.04-desktop",
-    "Name": "Ubuntu 24.04 LTS - Desktop (GUI)",
-    "File": "ubuntu-24.04-template.vhdx",
-    "Url": "https://cloud-images.ubuntu.com/noble/current/noble-server-cloudimg-amd64.img"
-  },
-  {
-    "Key": "ubuntu-22.04-server",
-    "Name": "Ubuntu 22.04 LTS - Server (CLI)",
-    "File": "ubuntu-22.04-server.vhdx",
-    "Url": "https://cloud-images.ubuntu.com/jammy/current/jammy-server-cloudimg-amd64.img"
-  },
-  {
-    "Key": "ubuntu-22.04-minimal",
-    "Name": "Ubuntu 22.04 LTS - Minimal (CLI)",
-    "File": "ubuntu-22.04-minimal.vhdx",
-    "Url": "https://cloud-images.ubuntu.com/minimal/releases/jammy/release/ubuntu-22.04-minimal-cloudimg-amd64.img"
-  },
-  {
-    "Key": "ubuntu-20.04-server",
-    "Name": "Ubuntu 20.04 LTS - Server (CLI)",
-    "File": "ubuntu-20.04-server.vhdx",
-    "Url": "https://cloud-images.ubuntu.com/focal/current/focal-server-cloudimg-amd64.img"
-  },
-  {
-    "Key": "ubuntu-20.04-minimal",
-    "Name": "Ubuntu 20.04 LTS - Minimal (CLI)",
-    "File": "ubuntu-20.04-minimal.vhdx",
-    "Url": "https://cloud-images.ubuntu.com/minimal/releases/focal/release/ubuntu-20.04-minimal-cloudimg-amd64.img"
-  },
-  {
-    "Key": "debian-13-generic",
-    "Name": "Debian 13 (Trixie) - Generic (CLI)",
-    "File": "debian-13-generic.vhdx",
-    "Url": "https://cloud.debian.org/images/cloud/trixie/latest/debian-13-generic-amd64.qcow2"
-  },
-  {
-    "Key": "debian-12-generic",
-    "Name": "Debian 12 (Bookworm) - Generic (CLI)",
-    "File": "debian-12-generic.vhdx",
-    "Url": "https://cloud.debian.org/images/cloud/bookworm/latest/debian-12-generic-amd64.qcow2"
-  },
-  {
-    "Key": "debian-11-generic",
-    "Name": "Debian 11 (Bullseye) - Generic (CLI)",
-    "File": "debian-11-generic.vhdx",
-    "Url": "https://cloud.debian.org/images/cloud/bullseye/latest/debian-11-generic-amd64.qcow2"
-  },
-  {
-    "Key": "flatcar-stable",
-    "Name": "Flatcar Container Linux - Stable (CLI)",
-    "File": "flatcar-stable.vhdx",
-    "Url": "https://stable.release.flatcar-linux.net/amd64-usr/current/flatcar_production_hyperv_vhdx_image.vhdx.zip"
-  },
-  {
-    "Key": "windows-11-pro",
-    "Name": "Windows 11 Pro (Golden Template)",
-    "File": "windows-11-pro.vhdx",
-    "Type": "windows",
-    "Url": ""
-  },
-  {
-    "Key": "windows-10-pro",
-    "Name": "Windows 10 Pro (Golden Template)",
-    "File": "windows-10-pro.vhdx",
-    "Type": "windows",
-    "Url": ""
-  }
+    {
+        "Key":  "ubuntu-26.04-server",
+        "Name":  "Ubuntu 26.04 LTS - Server (CLI)",
+        "File":  "ubuntu-26.04-server.vhdx",
+        "Url":  "https://cloud-images.ubuntu.com/releases/26.04/release/ubuntu-26.04-server-cloudimg-amd64.img"
+    },
+    {
+        "Key":  "ubuntu-26.04-desktop",
+        "Name":  "Ubuntu 26.04 LTS - Desktop (GUI)",
+        "File":  "ubuntu-26.04-server.vhdx",
+        "Url":  "https://cloud-images.ubuntu.com/releases/26.04/release/ubuntu-26.04-server-cloudimg-amd64.img"
+    },
+    {
+        "Key":  "ubuntu-24.04-server",
+        "Name":  "Ubuntu 24.04 LTS - Server (CLI)",
+        "File":  "ubuntu-24.04-template.vhdx",
+        "Url":  "https://cloud-images.ubuntu.com/noble/current/noble-server-cloudimg-amd64.img"
+    },
+    {
+        "Key":  "ubuntu-24.04-minimal",
+        "Name":  "Ubuntu 24.04 LTS - Minimal (CLI)",
+        "File":  "ubuntu-24.04-minimal.vhdx",
+        "Url":  "https://cloud-images.ubuntu.com/minimal/releases/noble/release/ubuntu-24.04-minimal-cloudimg-amd64.img"
+    },
+    {
+        "Key":  "ubuntu-24.04-desktop",
+        "Name":  "Ubuntu 24.04 LTS - Desktop (GUI)",
+        "File":  "ubuntu-24.04-template.vhdx",
+        "Url":  "https://cloud-images.ubuntu.com/noble/current/noble-server-cloudimg-amd64.img"
+    },
+    {
+        "Key":  "ubuntu-22.04-server",
+        "Name":  "Ubuntu 22.04 LTS - Server (CLI)",
+        "File":  "ubuntu-22.04-server.vhdx",
+        "Url":  "https://cloud-images.ubuntu.com/jammy/current/jammy-server-cloudimg-amd64.img"
+    },
+    {
+        "Key":  "ubuntu-22.04-minimal",
+        "Name":  "Ubuntu 22.04 LTS - Minimal (CLI)",
+        "File":  "ubuntu-22.04-minimal.vhdx",
+        "Url":  "https://cloud-images.ubuntu.com/minimal/releases/jammy/release/ubuntu-22.04-minimal-cloudimg-amd64.img"
+    },
+    {
+        "Key":  "ubuntu-20.04-server",
+        "Name":  "Ubuntu 20.04 LTS - Server (CLI)",
+        "File":  "ubuntu-20.04-server.vhdx",
+        "Url":  "https://cloud-images.ubuntu.com/focal/current/focal-server-cloudimg-amd64.img"
+    },
+    {
+        "Key":  "ubuntu-20.04-minimal",
+        "Name":  "Ubuntu 20.04 LTS - Minimal (CLI)",
+        "File":  "ubuntu-20.04-minimal.vhdx",
+        "Url":  "https://cloud-images.ubuntu.com/minimal/releases/focal/release/ubuntu-20.04-minimal-cloudimg-amd64.img"
+    },
+    {
+        "Key":  "debian-13-generic",
+        "Name":  "Debian 13 (Trixie) - Generic (CLI)",
+        "File":  "debian-13-generic.vhdx",
+        "Url":  "https://cloud.debian.org/images/cloud/trixie/latest/debian-13-generic-amd64.qcow2"
+    },
+    {
+        "Key":  "debian-12-generic",
+        "Name":  "Debian 12 (Bookworm) - Generic (CLI)",
+        "File":  "debian-12-generic.vhdx",
+        "Url":  "https://cloud.debian.org/images/cloud/bookworm/latest/debian-12-generic-amd64.qcow2"
+    },
+    {
+        "Key":  "debian-11-generic",
+        "Name":  "Debian 11 (Bullseye) - Generic (CLI)",
+        "File":  "debian-11-generic.vhdx",
+        "Url":  "https://cloud.debian.org/images/cloud/bullseye/latest/debian-11-generic-amd64.qcow2"
+    },
+    {
+        "Key":  "flatcar-stable",
+        "Name":  "Flatcar Container Linux - Stable (CLI)",
+        "File":  "flatcar-stable.vhdx",
+        "Url":  "https://stable.release.flatcar-linux.net/amd64-usr/current/flatcar_production_hyperv_vhdx_image.vhdx.zip"
+    },
+    {
+        "Key":  "windows-11-pro",
+        "Name":  "Windows 11 Pro (Golden Template)",
+        "File":  "windows-11-pro.vhdx",
+        "Type":  "windows",
+        "Url":  ""
+    },
+    {
+        "Key":  "windows-10-pro",
+        "Name":  "Windows 10 Pro (Golden Template)",
+        "File":  "windows-10-pro.vhdx",
+        "Type":  "windows",
+        "Url":  ""
+    }
 ]
