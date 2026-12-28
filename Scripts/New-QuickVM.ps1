@@ -367,6 +367,10 @@ local-hostname: $Name
     $desktopBlock = ""
     if ($isUbuntuDesktop) {
         $desktopBlock = @"
+output:
+  all: "| tee -a /var/log/cloud-init-output.log > /dev/tty1"
+bootcmd:
+  - [ sh, -c, "clear > /dev/tty1; echo '==================================================' > /dev/tty1; echo '  Installing Ubuntu Desktop (GUI) in progress...' > /dev/tty1; echo '  VM will auto-reboot into GUI when finished.' > /dev/tty1; echo '==================================================' > /dev/tty1" ]
 package_update: true
 package_upgrade: false
 packages:
