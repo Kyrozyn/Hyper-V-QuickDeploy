@@ -1,4 +1,4 @@
-﻿<#
+<#
 .SYNOPSIS
     GUI Manager bergaya klasik Hyper-V Manager (Full Async + Live Download Progress) untuk Ubuntu LTS (CLI) di Hyper-V.
 #>
@@ -35,9 +35,9 @@ public static class WinActivate {
 } catch {}
 
 $scriptDir      = "C:\HyperV\Scripts"
-$newVmScript    = Join-Path $scriptDir "New-UbuntuVM.ps1"
-$editVmScript   = Join-Path $scriptDir "Edit-UbuntuVM.ps1"
-$removeVmScript = Join-Path $scriptDir "Remove-UbuntuVM.ps1"
+$newVmScript    = Join-Path $scriptDir "New-QuickVM.ps1"
+$editVmScript   = Join-Path $scriptDir "Edit-QuickVM.ps1"
+$removeVmScript = Join-Path $scriptDir "Remove-QuickVM.ps1"
 $catalogPath    = "C:\HyperV\Templates\images.json"
 $templatesDir   = "C:\HyperV\Templates"
 $qemuImgPath    = "C:\HyperV\Tools\qemu-img\qemu-img.exe"
@@ -457,7 +457,7 @@ function Update-TemplateStatus {
             $panelWinGuide.Visibility = "Collapsed"
         }
     } elseif ($isWin) {
-        $txtTemplateStatus.Text = "No template yet — pick ISO"
+        $txtTemplateStatus.Text = "No template yet � pick ISO"
         $btnDownloadImg.Content = "Build ISO..."
         $btnDownloadImg.IsEnabled = (-not $script:sync.Busy)
         $panelWinGuide.Visibility = "Visible"

@@ -3,9 +3,9 @@
     Membuat dan menjalankan VM Ubuntu Server 24.04 baru secara instan dari template VHDX (Differencing Disk + cloud-init).
 
 .EXAMPLE
-    .\New-UbuntuVM.ps1 -Name web01
-    .\New-UbuntuVM.ps1 -Name db01 -MemoryGB 4 -CpuCount 2 -DiskSizeGB 40 -Username admin -Password "PasswordKuat123"
-    .\New-UbuntuVM.ps1 -Name app01 -StaticIP "192.168.1.50/24" -Gateway "192.168.1.1" -DnsServers "1.1.1.1,8.8.8.8"
+    .\New-QuickVM.ps1 -Name web01
+    .\New-QuickVM.ps1 -Name db01 -MemoryGB 4 -CpuCount 2 -DiskSizeGB 40 -Username admin -Password "PasswordKuat123"
+    .\New-QuickVM.ps1 -Name app01 -StaticIP "192.168.1.50/24" -Gateway "192.168.1.1" -DnsServers "1.1.1.1,8.8.8.8"
 #>
 [CmdletBinding()]
 param(
@@ -49,7 +49,7 @@ if ([string]::IsNullOrWhiteSpace($TemplatePath)) {
             throw "Template Windows '$($entry.Name)' belum tersedia di: $TemplatePath. Gunakan C:\HyperV\Scripts\New-WindowsTemplate.ps1 dengan ISO resmi Windows untuk membuatnya sekali saja."
         }
         Write-Host "Template belum ada, mengunduh '$($entry.Name)'..." -ForegroundColor Yellow
-        $downloader = Join-Path $PSScriptRoot "Get-UbuntuTemplate.ps1"
+        $downloader = Join-Path $PSScriptRoot "Get-VMTemplate.ps1"
         & $downloader -ImageKey $ImageKey | Out-Null
     }
 }
@@ -444,4 +444,4 @@ Write-Host ""
 Write-Host "SELESAI! VM '$Name' siap digunakan." -ForegroundColor Green
 Write-Host "  Folder : $vmDir"
 Write-Host "  Login  : $Username / $Password"
-Write-Host "  Cek IP : .\List-UbuntuVMs.ps1 (tunggu ~30-60 detik pada boot pertama)" -ForegroundColor Gray
+Write-Host "  Cek IP : .\List-QuickVMs.ps1 (tunggu ~30-60 detik pada boot pertama)" -ForegroundColor Gray

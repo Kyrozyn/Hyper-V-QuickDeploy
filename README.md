@@ -94,25 +94,25 @@ All core PowerShell scripts can also be used directly without the GUI:
 
 ```powershell
 # Create an Ubuntu 24.04 LTS VM (DHCP)
-C:\HyperV\Scripts\New-UbuntuVM.ps1 -Name web01 -ImageKey ubuntu-24.04-server
+C:\HyperV\Scripts\New-QuickVM.ps1 -Name web01 -ImageKey ubuntu-24.04-server
 
 # Create a Debian 13 VM with Static IP
-C:\HyperV\Scripts\New-UbuntuVM.ps1 -Name db01 -ImageKey debian-13-generic -CpuCount 2 -MemoryGB 4 -DiskSizeGB 30 -Username debian -Password "StrongPassword" -StaticIP "192.168.1.50/24" -Gateway "192.168.1.1"
+C:\HyperV\Scripts\New-QuickVM.ps1 -Name db01 -ImageKey debian-13-generic -CpuCount 2 -MemoryGB 4 -DiskSizeGB 30 -Username debian -Password "StrongPassword" -StaticIP "192.168.1.50/24" -Gateway "192.168.1.1"
 
 # Create a Flatcar Container Linux VM
-C:\HyperV\Scripts\New-UbuntuVM.ps1 -Name docker01 -ImageKey flatcar-stable -Username core -Password "StrongPassword"
+C:\HyperV\Scripts\New-QuickVM.ps1 -Name docker01 -ImageKey flatcar-stable -Username core -Password "StrongPassword"
 
 # List VMs
-C:\HyperV\Scripts\List-UbuntuVMs.ps1
+C:\HyperV\Scripts\List-QuickVMs.ps1
 
 # Edit a VM (must be Off)
-C:\HyperV\Scripts\Edit-UbuntuVM.ps1 -Name web01 -CpuCount 4 -MemoryGB 4 -DiskSizeGB 40
+C:\HyperV\Scripts\Edit-QuickVM.ps1 -Name web01 -CpuCount 4 -MemoryGB 4 -DiskSizeGB 40
 
 # Delete a VM and its differencing disk
-C:\HyperV\Scripts\Remove-UbuntuVM.ps1 -Name web01
+C:\HyperV\Scripts\Remove-QuickVM.ps1 -Name web01
 
 # Pre-download a template
-C:\HyperV\Scripts\Get-UbuntuTemplate.ps1 -ImageKey ubuntu-26.04-minimal
+C:\HyperV\Scripts\Get-VMTemplate.ps1 -ImageKey ubuntu-26.04-minimal
 ```
 
 ---
@@ -125,13 +125,13 @@ Hyper-V-QuickDeploy/
 ├── Templates/
 │   └── images.json                  # OS cloud image & Windows template catalog
 ├── Scripts/
-│   ├── Ubuntu-VM-Manager.ps1        # Main WPF GUI (Hyper-V QuickDeploy)
-│   ├── Launch-UbuntuVMManager.vbs   # Silent launcher (no console window)
-│   ├── New-UbuntuVM.ps1             # Provision Linux & Windows VMs
-│   ├── Edit-UbuntuVM.ps1            # Edit VM specs, rename, resize, seed.iso
-│   ├── Remove-UbuntuVM.ps1          # Remove VM & differencing disk folder
-│   ├── List-UbuntuVMs.ps1           # Quick CLI VM status table
-│   ├── Get-UbuntuTemplate.ps1       # Download & convert cloud images to VHDX
+│   ├── HyperV-QuickDeploy.ps1        # Main WPF GUI (Hyper-V QuickDeploy)
+│   ├── Launch-QuickDeploy.vbs   # Silent launcher (no console window)
+│   ├── New-QuickVM.ps1             # Provision Linux & Windows VMs
+│   ├── Edit-QuickVM.ps1            # Edit VM specs, rename, resize, seed.iso
+│   ├── Remove-QuickVM.ps1          # Remove VM & differencing disk folder
+│   ├── List-QuickVMs.ps1           # Quick CLI VM status table
+│   ├── Get-VMTemplate.ps1       # Download & convert cloud images to VHDX
 │   └── New-WindowsTemplate.ps1      # Helper to build Windows 10/11 Pro templates
 ├── .gitignore
 ├── LICENSE

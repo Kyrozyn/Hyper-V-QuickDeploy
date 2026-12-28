@@ -3,7 +3,7 @@
     Mematikan dan menghapus VM Ubuntu beserta differencing disk dan seed ISO-nya.
 
 .EXAMPLE
-    .\Remove-UbuntuVM.ps1 -Name web01
+    .\Remove-QuickVM.ps1 -Name web01
 #>
 [CmdletBinding(SupportsShouldProcess = $true)]
 param(

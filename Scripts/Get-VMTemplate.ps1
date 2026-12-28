@@ -3,8 +3,8 @@
     Download dan konversi Ubuntu LTS Cloud Image ke template Hyper-V VHDX (Read-Only).
 
 .EXAMPLE
-    .\Get-UbuntuTemplate.ps1 -ImageKey ubuntu-26.04-server
-    .\Get-UbuntuTemplate.ps1 -ImageKey ubuntu-22.04-minimal
+    .\Get-VMTemplate.ps1 -ImageKey ubuntu-26.04-server
+    .\Get-VMTemplate.ps1 -ImageKey ubuntu-22.04-minimal
 #>
 [CmdletBinding()]
 param(
